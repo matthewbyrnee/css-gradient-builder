@@ -10,3 +10,5 @@ A simple tool for creating CSS gradients.
 
 ## Purpose
 To make CSS gradient creation easier.
+## Usage
+Choose gradient colors and adjust their direction to create a CSS design.
