@@ -12,3 +12,5 @@ A simple tool for creating CSS gradients.
 To make CSS gradient creation easier.
 ## Usage
 Choose gradient colors and adjust their direction to create a CSS design.
+## Example
+Create a linear gradient using blue and purple colors.
