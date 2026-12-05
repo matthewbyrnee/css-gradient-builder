@@ -14,3 +14,5 @@ To make CSS gradient creation easier.
 Choose gradient colors and adjust their direction to create a CSS design.
 ## Example
 Create a linear gradient using blue and purple colors.
+## Project Goals
+Simplify gradient creation for web design projects.
