@@ -19,3 +19,5 @@ Simplify gradient creation for web design projects.
 ## Key Benefits
 - Flexible gradient designs
 - Convenient CSS generation
+## Future Improvements
+- Support multiple gradient color stops.
