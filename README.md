@@ -21,3 +21,5 @@ Simplify gradient creation for web design projects.
 - Convenient CSS generation
 ## Future Improvements
 - Support multiple gradient color stops.
+## Usage Tips
+Preview gradient colors before using the CSS code.
